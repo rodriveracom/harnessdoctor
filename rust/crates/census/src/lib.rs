@@ -5,6 +5,7 @@
 pub mod command;
 mod go;
 mod json;
+pub mod usage;
 
 use std::collections::{BTreeMap, BTreeSet};
 
